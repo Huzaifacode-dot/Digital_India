@@ -1,0 +1,62 @@
+DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING 
+PROJECT SOP AND GUILDELINES
+Course:  Data Visualization with Python Csourse code:  24CSE463
+Sem :IV Max. marks: 20
+Batch : B2
+1. Objective
+The objective of this project is to enable students to apply data visualization 
+techniques using Python tools to analyze datasets and present meaningful insights 
+through graphical representations. The project aims to enhance analytical, technical, 
+and presentation skills.
+2. Project Description
+Students are required to:
+Select a real-world dataset 
+Perform data preprocessing and analysis 
+Create meaningful visualizations using Python libraries such as: 
+oMatplotlib 
+oSeaborn 
+oPlotly (optional) 
+Interpret and present insights derived from the data 
+3. Project Guidelines
+Each student must complete ONE PROJECT INDIVIDUALLY  (Single 
+Student – Single Project)  Dataset selection must be approved by the faculty  
+The project should demonstrate original work and creativity  
+Proper documentation and structured coding practices must be followed 
+Students must be able to explain their code and outputs during evaluation  
+4. Project Components & Marks Distribution
+SN Project Marks
+1 Presentation 5
+2 Project Execution 10
+3 Project  Report 5
+Total 20
+5. Report Guidelines
+Maximum length: 20–30 pages
+Font: Times New Roman
+Font Size: 
+oHeadings: 16–18 
+oContent: 12 
+Line Spacing: 1.5
+Paper Size: A4
+Black Soft Binding 
+Report Structure:
+1.Cover Page 
+2.Acknowledgement 
+3.Abstract 
+4.Table of Contents 
+5.List of Figures & Tables 
+6.Chapters (Introduction, Dataset, EDA, Visualization, etc.) 
+7.Results and Discussion 
+8.Conclusion 9.References   
+6. Submission Guidelines
+ Submit one hard copy  to the concerned faculty 
+ Submit soft copy in PDF format  
+ Submission must be completed before the deadline  
+ Late submission may result in mark deduction  
+ File naming format:
+USN_Name_SubjectCode_Project.pdf
+7. Expected Outcomes
+Students will be able to:
+Analyze datasets effectively 
+Create meaningful visualizations 
+Communicate insights clearly 
+Develop practical skills in Python-based data visualization

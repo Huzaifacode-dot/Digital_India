@@ -1,0 +1,114 @@
+A  PROJECT REPORT
+on 
+DATA VISUALIZATION WITH PYTHON  (24CSE463)
+TITLE
+Submitted by
+NAME
+USN:
+Under the guidance of
+Ms. Professor  NAME
+Designation
+In partial fulfillment for the award of the degree of
+BACHELOR OF ENGINEERING
+in
+COMPUTER SCIENCE AND ENGINEERING
+Academic Year: 2025-26 (EVEN SEM)CERTIFICATE
+This is to certify that the mini project work titled “Xyzxyzxyzxyzxyz Xyzxyzxyxzxyz ” is a bonafide 
+work carried out by Name of the student (1NH24CSXYZ) in partial fulfillment of the degree of 
+Bachelor of Engineering in Computer Science and Engineering of the New Horizon College of 
+Engineering during the year 2025-2026.
+Signature of Guide Signature of HOD
+SEMESTER END EXAMINATION
+Name of the Examiner Signature with date
+1.
+2.VIABSTRACTVIACKNOWLEDGEMENT
+The satisfaction and euphoria that accompany the successful completion of any task 
+would be impossible without the mention of the people who made it possible, who’s 
+constant guidance and encouragement crowned our efforts with success.
+I have great pleasure in expressing gratitude to Dr. Mohan Manghnani , Chairman, New 
+Horizon Educational Institutions, for providing necessary infrastructure and creating 
+good environment.
+I take this opportunity to express my profound gratitude to Dr. Manjunatha , Principal, 
+New Horizon College of Engineering, for the constant support and encouragement.
+I would like to thank Dr. Anandhi R J, Professor and Dean-Academics, NHCE, for her 
+valuable guidance.
+I would also like to thank Dr. B. Rajalakshmi,  Professor and HOD, Department of 
+Computer Science and Engineering, for the constant support.
+I also express my gratitude to Ms/Mr/Dr. Guide name , Designation , Department of 
+Computer Science and Engineering, my mini project reviewer, for constantly monitoring 
+the development of the project and setting up precise deadlines. Her valuable 
+suggestions were the motivating factors in completing the work.
+Student  Name 
+USN:VICONTENTS
+ABSTRACT I
+ACKNOWLEDGEMENT II
+CONTENTS III
+LIST OF FIGURES V
+1.INTRODUCTION 1
+1.1 PROBLEM DEFINITION 1
+1.2 OBJECTIVES 2
+           1.3       METHODOLOGIES TO BE FOLLOWED 3
+2.DATASET DESCRIPTION 4
+2.1 DATASET 4
+2.2 FEATURES DESCRIPTION 6
+2.3 DATA PREPROCESSING 6
+3.TOOLS AND TECHNOLOGIES 7
+3.1        PYTHON 7
+3.2 MATPLOTLIB                                                8
+3.3         SEABORN                                                                             9
+3.4        PANDAS 10
+4.EXPLORATORY DATA ANALYSIS (EDA) 11
+4.1 DATA CLEANING 11
+4.2        STATISTICAL ANALYSIS 12
+4.3       CORRELATION ANALYSIS 13
+5.DATA VISUALIZATION 14VI5.1 BAR CHART 14
+5.2 HISTROGRAM 15
+5.3        BOX PLOTS 16
+5.4        HEATMAPS 17
+6.  RESULTS AND DISCUSSION 18
+6.1       DATASET INSIGHTS 19
+6.2       COMPARISON ANALYSIS 20
+6.3      OBSERVATION 21
+7.CONCLUSION               22
+8.REFERENCES               23VILIST OF FIGURES
+Figure No. Description Page No.
+1.1
+1.2
+2.1
+2.2VILIST OF TABLES
+Table No. Description Page No.
+1.1
+1.2
+2.1
+2.2Mini Project Title
+Department of CSE, NHCE 8CHAPTER 1 INTRODUCTION
+1.1PROBLEM DEFINITION
+.
+1.2Mini Project Title
+Department of CSE, NHCE 81.3OBJECTIVESMini Project Title
+Department of CSE, NHCE 81.4METHODOLOGIES TO BE FOLLOWEDMini Project Title
+Department of CSE, NHCE 8CHAPTER 2
+DATASET DESCRIPTION
+2.1DATSET
+2.2FEATURE DESCRIPTIONMini Project Title
+Department of CSE, NHCE 8Mini Project Title
+Department of CSE, NHCE 82.3DATA   PRE-PROCESSINGMini Project Title
+Department of CSE, NHCE 8CHAPTER 3
+TOOLS AND TECHNOLOGIES
+3.1PYTHON
+3.2MATPLOLIB
+3.3SEABORN
+3.4PANDASMini Project Title
+Department of CSE, NHCE 8CHAPTER 4
+ EXPLORATORY DATA ANALYSIS (EDA)
+4.1  DATA CLEANING
+4.2  STATISITICAL ANALYSIS
+4.3 CORRELATION ANALYSIS
+Fig. No. 4.1.1Mini Project Title
+Department of CSE, NHCE 10CHAPTER 5
+DATA VISUALIZATIONMini Project Title
+Department of CSE, NHCE 10CHAPTER 6   
+RESULTS AND DISCUSSIONMini Project Title
+Department of CSE, NHCE 12CHAPTER 7
+CONCLUSIONMini Project Title
+Department of CSE, NHCE 12REFERENCES
